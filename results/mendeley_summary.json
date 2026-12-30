@@ -1,0 +1,113 @@
+{
+  "paper": {
+    "photos": 565,
+    "not_read": 488,
+    "photos_correct": 3,
+    "photo_accuracy": 0.005,
+    "photo_ci": [
+      0.002,
+      0.015
+    ],
+    "drop_sensitivity": 0.019,
+    "drop_specificity": 0.12,
+    "per_group": {
+      "O-": "0/28",
+      "O+": "2/163",
+      "A-": "1/25",
+      "A+": "0/122",
+      "B-": "0/4",
+      "B+": "0/148",
+      "AB-": "0/22",
+      "AB+": "0/53"
+    }
+  },
+  "paper, refitted": {
+    "photos": 565,
+    "not_read": 406,
+    "photos_correct": 24,
+    "photo_accuracy": 0.042,
+    "photo_ci": [
+      0.029,
+      0.062
+    ],
+    "drop_sensitivity": 0.187,
+    "drop_specificity": 0.121,
+    "per_group": {
+      "O-": "0/28",
+      "O+": "7/163",
+      "A-": "3/25",
+      "A+": "4/122",
+      "B-": "0/4",
+      "B+": "2/148",
+      "AB-": "4/22",
+      "AB+": "4/53"
+    }
+  },
+  "paper, drops given": {
+    "photos": 565,
+    "not_read": 0,
+    "photos_correct": 89,
+    "photo_accuracy": 0.158,
+    "photo_ci": [
+      0.13,
+      0.19
+    ],
+    "drop_sensitivity": 0.241,
+    "drop_specificity": 1.0,
+    "per_group": {
+      "O-": "28/28",
+      "O+": "23/163",
+      "A-": "24/25",
+      "A+": "10/122",
+      "B-": "0/4",
+      "B+": "0/148",
+      "AB-": "4/22",
+      "AB+": "0/53"
+    }
+  },
+  "paper, refitted, drops given": {
+    "photos": 565,
+    "not_read": 0,
+    "photos_correct": 471,
+    "photo_accuracy": 0.834,
+    "photo_ci": [
+      0.801,
+      0.862
+    ],
+    "drop_sensitivity": 0.966,
+    "drop_specificity": 0.914,
+    "per_group": {
+      "O-": "16/28",
+      "O+": "135/163",
+      "A-": "19/25",
+      "A+": "90/122",
+      "B-": "0/4",
+      "B+": "140/148",
+      "AB-": "21/22",
+      "AB+": "50/53"
+    }
+  },
+  "DropType": {
+    "photos": 565,
+    "not_read": 2,
+    "photos_correct": 552,
+    "photo_accuracy": 0.977,
+    "photo_ci": [
+      0.961,
+      0.987
+    ],
+    "drop_sensitivity": 0.99,
+    "drop_specificity": 0.989,
+    "per_group": {
+      "O-": "26/28",
+      "O+": "161/163",
+      "A-": "25/25",
+      "A+": "114/122",
+      "B-": "4/4",
+      "B+": "148/148",
+      "AB-": "22/22",
+      "AB+": "52/53"
+    },
+    "drops_with_box_overlap_over_half": 0.973
+  }
+}

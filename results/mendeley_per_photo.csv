@@ -1,0 +1,566 @@
+file,group,paper,"paper, refitted","paper, drops given","paper, refitted, drops given",DropType,grain_A,grain_B,grain_D
+AB_Negative/AB_Negative_001.jpg,AB-,not read,AB+,AB-,AB-,AB-,31.46,22.18,1.81
+AB_Negative/AB_Negative_002.jpg,AB-,not read,not read,AB-,AB-,AB-,30.41,21.35,1.76
+AB_Negative/AB_Negative_003.jpg,AB-,not read,not read,AB-,AB-,AB-,32.54,20.77,1.82
+AB_Negative/AB_Negative_004.jpg,AB-,not read,not read,AB-,AB-,AB-,33.55,22.51,1.84
+AB_Negative/AB_Negative_005.jpg,AB-,not read,not read,A-,AB-,AB-,27.49,18.99,2.16
+AB_Negative/AB_Negative_006.jpg,AB-,not read,not read,A-,AB-,AB-,33.82,22.07,2.09
+AB_Negative/AB_Negative_007.jpg,AB-,not read,AB-,O-,AB-,AB-,35.27,21.7,1.65
+AB_Negative/AB_Negative_008.jpg,AB-,not read,not read,O-,AB-,AB-,18.54,13.43,1.54
+AB_Negative/AB_Negative_009.jpg,AB-,not read,not read,O-,AB-,AB-,34.58,21.33,1.95
+AB_Negative/AB_Negative_010.jpg,AB-,not read,AB-,O-,AB-,AB-,34.25,22.04,1.78
+AB_Negative/AB_Negative_011.jpg,AB-,not read,AB-,O-,AB-,AB-,33.06,21.93,1.55
+AB_Negative/AB_Negative_012.jpg,AB-,not read,not read,O-,AB-,AB-,40.0,22.57,1.93
+AB_Negative/AB_Negative_013.jpg,AB-,not read,not read,A-,AB-,AB-,30.97,22.3,1.65
+AB_Negative/AB_Negative_014.jpg,AB-,not read,not read,A-,AB-,AB-,29.54,21.28,1.77
+AB_Negative/AB_Negative_015.jpg,AB-,not read,not read,A-,AB-,AB-,30.37,22.71,1.73
+AB_Negative/AB_Negative_016.jpg,AB-,not read,not read,A-,AB-,AB-,30.94,22.19,1.65
+AB_Negative/AB_Negative_017.jpg,AB-,not read,not read,A-,AB+,AB-,32.72,22.75,1.66
+AB_Negative/AB_Negative_018.jpg,AB-,not read,not read,A-,AB-,AB-,31.19,23.5,1.94
+AB_Negative/AB_Negative_019.jpg,AB-,not read,not read,A-,AB-,AB-,29.64,22.4,1.71
+AB_Negative/AB_Negative_020.jpg,AB-,B-,AB-,A-,AB-,AB-,28.35,21.0,1.93
+AB_Negative/AB_Negative_021.jpg,AB-,not read,not read,A-,AB-,AB-,31.96,22.63,2.01
+AB_Negative/AB_Negative_022.jpg,AB-,not read,not read,A-,AB-,AB-,25.69,22.54,1.64
+AB_Positive/AB_Positive_001.jpg,AB+,O-,AB+,O-,AB-,AB+,30.61,35.8,32.52
+AB_Positive/AB_Positive_002.jpg,AB+,O-,AB+,O-,AB-,AB+,27.2,25.64,29.0
+AB_Positive/AB_Positive_003.jpg,AB+,O-,AB+,A-,AB+,AB+,33.85,21.52,35.15
+AB_Positive/AB_Positive_004.jpg,AB+,not read,not read,A-,AB+,AB+,33.7,27.49,32.89
+AB_Positive/AB_Positive_005.jpg,AB+,not read,not read,A-,AB+,AB+,32.75,25.12,36.82
+AB_Positive/AB_Positive_006.jpg,AB+,A-,A-,A-,AB+,AB+,32.17,22.83,30.48
+AB_Positive/AB_Positive_007.jpg,AB+,not read,not read,A-,AB+,AB+,28.91,23.14,35.26
+AB_Positive/AB_Positive_008.jpg,AB+,not read,AB-,A-,AB+,AB+,25.45,25.92,23.12
+AB_Positive/AB_Positive_009.jpg,AB+,not read,not read,O-,AB-,AB+,20.28,23.82,18.19
+AB_Positive/AB_Positive_010.jpg,AB+,not read,not read,O-,AB+,B+,0.0,11.96,23.46
+AB_Positive/AB_Positive_011.jpg,AB+,not read,not read,O+,AB+,AB+,49.07,8.1,22.52
+AB_Positive/AB_Positive_012.jpg,AB+,not read,not read,O-,AB+,AB+,29.78,34.82,34.95
+AB_Positive/AB_Positive_013.jpg,AB+,not read,B-,A-,AB+,AB+,28.37,31.92,34.66
+AB_Positive/AB_Positive_014.jpg,AB+,not read,not read,O-,AB+,AB+,39.86,33.39,43.0
+AB_Positive/AB_Positive_015.jpg,AB+,O-,AB-,O-,AB+,AB+,40.82,33.57,43.13
+AB_Positive/AB_Positive_016.jpg,AB+,not read,not read,O-,AB+,AB+,33.13,29.86,37.45
+AB_Positive/AB_Positive_017.jpg,AB+,not read,not read,O-,AB+,AB+,36.71,30.41,37.91
+AB_Positive/AB_Positive_018.jpg,AB+,not read,not read,O-,AB+,AB+,37.4,28.08,38.31
+AB_Positive/AB_Positive_019.jpg,AB+,not read,AB-,A-,AB+,AB+,30.78,31.11,38.09
+AB_Positive/AB_Positive_020.jpg,AB+,not read,not read,A-,AB+,AB+,31.07,32.34,36.68
+AB_Positive/AB_Positive_021.jpg,AB+,not read,not read,A-,AB+,AB+,30.21,31.11,30.92
+AB_Positive/AB_Positive_022.jpg,AB+,not read,not read,A-,AB+,AB+,30.51,30.99,31.74
+AB_Positive/AB_Positive_023.jpg,AB+,not read,not read,A-,AB+,AB+,28.01,31.4,35.13
+AB_Positive/AB_Positive_024.jpg,AB+,not read,AB-,A-,AB+,AB+,32.37,26.58,42.67
+AB_Positive/AB_Positive_025.jpg,AB+,not read,not read,A-,AB+,AB+,28.68,25.7,40.24
+AB_Positive/AB_Positive_026.jpg,AB+,not read,not read,O-,AB+,AB+,32.14,27.03,33.44
+AB_Positive/AB_Positive_027.jpg,AB+,not read,not read,A-,AB+,AB+,29.74,24.93,39.16
+AB_Positive/AB_Positive_028.jpg,AB+,not read,not read,O-,AB+,AB+,28.03,27.71,36.39
+AB_Positive/AB_Positive_029.jpg,AB+,not read,AB-,O-,AB+,AB+,35.15,26.02,29.01
+AB_Positive/AB_Positive_030.jpg,AB+,not read,not read,A-,AB+,AB+,34.62,23.47,28.76
+AB_Positive/AB_Positive_031.jpg,AB+,not read,not read,A-,AB+,AB+,31.96,23.35,23.46
+AB_Positive/AB_Positive_032.jpg,AB+,not read,AB+,O-,AB+,AB+,37.21,25.38,30.3
+AB_Positive/AB_Positive_033.jpg,AB+,not read,not read,A-,AB+,AB+,36.16,25.76,26.65
+AB_Positive/AB_Positive_034.jpg,AB+,not read,A-,A-,AB+,AB+,34.07,28.27,28.24
+AB_Positive/AB_Positive_035.jpg,AB+,not read,not read,A-,AB+,AB+,30.47,28.37,29.87
+AB_Positive/AB_Positive_036.jpg,AB+,not read,not read,A-,AB+,AB+,32.35,28.95,28.24
+AB_Positive/AB_Positive_037.jpg,AB+,not read,not read,O-,AB+,AB+,35.23,28.38,23.39
+AB_Positive/AB_Positive_038.jpg,AB+,not read,AB-,A-,AB+,AB+,34.16,23.68,27.68
+AB_Positive/AB_Positive_039.jpg,AB+,not read,not read,O-,AB+,AB+,37.16,32.23,24.51
+AB_Positive/AB_Positive_040.jpg,AB+,not read,not read,A-,AB+,AB+,33.66,31.91,24.33
+AB_Positive/AB_Positive_041.jpg,AB+,not read,not read,A-,AB+,AB+,34.2,33.09,25.02
+AB_Positive/AB_Positive_042.jpg,AB+,not read,not read,O-,AB+,AB+,37.14,33.18,22.33
+AB_Positive/AB_Positive_043.jpg,AB+,not read,not read,O-,AB+,AB+,35.79,32.27,13.67
+AB_Positive/AB_Positive_044.jpg,AB+,not read,not read,O-,AB+,AB+,31.35,29.4,39.96
+AB_Positive/AB_Positive_045.jpg,AB+,not read,not read,A-,AB+,AB+,24.57,26.34,39.98
+AB_Positive/AB_Positive_046.jpg,AB+,not read,not read,A-,AB+,AB+,32.93,31.46,35.93
+AB_Positive/AB_Positive_047.jpg,AB+,not read,not read,O-,AB+,AB+,29.94,30.57,27.24
+AB_Positive/AB_Positive_048.jpg,AB+,not read,not read,O-,AB+,AB+,29.69,32.68,35.98
+AB_Positive/AB_Positive_049.jpg,AB+,not read,AB-,A-,AB+,AB+,29.75,26.24,44.34
+AB_Positive/AB_Positive_050.jpg,AB+,not read,not read,A-,AB+,AB+,28.14,24.75,42.2
+AB_Positive/AB_Positive_051.jpg,AB+,not read,not read,A-,AB+,AB+,31.13,27.78,43.17
+AB_Positive/AB_Positive_052.jpg,AB+,not read,not read,A-,AB+,AB+,27.88,27.06,37.37
+AB_Positive/AB_Positive_053.jpg,AB+,not read,not read,A-,AB+,AB+,28.35,24.38,43.46
+A_Negative/A_Negative_001.jpg,A-,not read,not read,A-,A-,A-,31.02,1.61,1.72
+A_Negative/A_Negative_002.jpg,A-,not read,not read,A-,A-,A-,27.75,1.63,1.68
+A_Negative/A_Negative_003.jpg,A-,O-,A+,A-,A-,A-,30.5,1.6,1.77
+A_Negative/A_Negative_004.jpg,A-,O-,AB-,O-,A-,A-,34.68,1.62,1.94
+A_Negative/A_Negative_005.jpg,A-,not read,not read,A-,A-,A-,27.55,1.55,1.8
+A_Negative/A_Negative_006.jpg,A-,not read,not read,A-,A-,A-,28.94,1.52,1.68
+A_Negative/A_Negative_007.jpg,A-,O-,A-,A-,A-,A-,31.19,1.79,1.77
+A_Negative/A_Negative_008.jpg,A-,O-,B-,A-,A-,A-,30.96,1.64,1.77
+A_Negative/A_Negative_009.jpg,A-,not read,AB-,A-,A-,A-,32.14,1.59,1.6
+A_Negative/A_Negative_010.jpg,A-,not read,not read,A-,A-,A-,25.56,1.45,1.53
+A_Negative/A_Negative_011.jpg,A-,not read,AB-,A-,A-,A-,31.06,1.42,1.64
+A_Negative/A_Negative_012.jpg,A-,not read,not read,A-,A-,A-,31.61,1.38,1.77
+A_Negative/A_Negative_013.jpg,A-,not read,AB-,A-,A-,A-,31.76,1.54,1.83
+A_Negative/A_Negative_014.jpg,A-,AB-,AB-,A-,A-,A-,29.77,1.69,1.88
+A_Negative/A_Negative_015.jpg,A-,A-,AB+,A-,A-,A-,32.85,1.48,1.63
+A_Negative/A_Negative_016.jpg,A-,not read,not read,A-,A-,A-,26.26,1.46,1.52
+A_Negative/A_Negative_017.jpg,A-,O-,AB-,A-,A+,A-,30.26,1.79,1.54
+A_Negative/A_Negative_018.jpg,A-,not read,not read,A-,A+,A-,26.44,1.68,1.62
+A_Negative/A_Negative_019.jpg,A-,not read,not read,A-,A-,A-,30.53,1.58,1.6
+A_Negative/A_Negative_020.jpg,A-,not read,A-,A-,A+,A-,25.91,1.67,1.62
+A_Negative/A_Negative_021.jpg,A-,not read,not read,A-,A-,A-,30.28,1.53,1.75
+A_Negative/A_Negative_022.jpg,A-,not read,A-,A-,A+,A-,32.25,1.61,1.66
+A_Negative/A_Negative_023.jpg,A-,not read,not read,A-,A+,A-,32.4,1.58,1.59
+A_Negative/A_Negative_024.jpg,A-,not read,AB-,A-,A-,A-,29.34,1.53,1.76
+A_Negative/A_Negative_025.jpg,A-,not read,not read,A-,A+,A-,29.68,1.73,1.56
+A_Positive/A_Positive_001.jpg,A+,O-,O+,O-,O+,O+,2.17,2.68,24.79
+A_Positive/A_Positive_002.jpg,A+,A-,O+,O-,O+,O+,2.43,2.06,23.29
+A_Positive/A_Positive_003.jpg,A+,not read,AB+,O-,O+,A+,2.81,1.94,19.24
+A_Positive/A_Positive_004.jpg,A+,A-,AB-,A+,A+,A+,23.18,1.74,32.07
+A_Positive/A_Positive_005.jpg,A+,not read,not read,A+,A+,A+,22.97,1.49,30.59
+A_Positive/A_Positive_006.jpg,A+,A-,AB+,A-,AB+,A+,31.94,1.58,36.24
+A_Positive/A_Positive_007.jpg,A+,not read,A-,A-,AB+,A+,27.13,1.59,35.68
+A_Positive/A_Positive_008.jpg,A+,A-,AB+,A-,A+,A+,23.23,1.89,28.65
+A_Positive/A_Positive_009.jpg,A+,not read,not read,A-,A+,A+,24.27,1.62,23.55
+A_Positive/A_Positive_010.jpg,A+,B-,AB-,A-,A+,A+,33.07,1.74,30.27
+A_Positive/A_Positive_011.jpg,A+,not read,not read,A-,A+,A+,33.98,1.47,27.57
+A_Positive/A_Positive_012.jpg,A+,not read,not read,A-,A+,A+,22.55,2.15,32.05
+A_Positive/A_Positive_013.jpg,A+,not read,not read,A-,A+,A+,19.26,2.03,29.02
+A_Positive/A_Positive_014.jpg,A+,A-,AB+,A-,A+,A+,22.58,1.84,31.97
+A_Positive/A_Positive_015.jpg,A+,not read,not read,A-,A+,A+,29.23,1.78,40.89
+A_Positive/A_Positive_016.jpg,A+,not read,not read,A-,A+,A+,25.34,1.65,24.16
+A_Positive/A_Positive_017.jpg,A+,not read,not read,A-,A+,A+,25.86,1.71,32.21
+A_Positive/A_Positive_018.jpg,A+,not read,not read,A-,A-,A+,29.89,1.59,23.47
+A_Positive/A_Positive_019.jpg,A+,not read,not read,A-,A-,A+,39.35,1.39,18.51
+A_Positive/A_Positive_020.jpg,A+,not read,not read,A-,A-,A+,29.72,1.58,24.34
+A_Positive/A_Positive_021.jpg,A+,not read,not read,A-,A+,A+,27.46,1.31,24.48
+A_Positive/A_Positive_022.jpg,A+,O-,AB+,A-,A+,A+,28.4,1.62,43.62
+A_Positive/A_Positive_023.jpg,A+,not read,not read,A-,A+,A+,24.38,1.42,39.55
+A_Positive/A_Positive_024.jpg,A+,not read,not read,O-,A+,A+,31.51,2.43,28.71
+A_Positive/A_Positive_025.jpg,A+,not read,not read,O-,A+,A+,31.91,1.97,32.78
+A_Positive/A_Positive_026.jpg,A+,not read,AB-,A-,AB+,A+,23.61,1.57,27.77
+A_Positive/A_Positive_027.jpg,A+,not read,not read,A-,A-,A+,25.16,1.45,29.66
+A_Positive/A_Positive_028.jpg,A+,not read,AB+,A-,A+,A+,22.91,1.56,16.8
+A_Positive/A_Positive_029.jpg,A+,not read,AB-,A-,A+,A+,27.65,1.53,16.58
+A_Positive/A_Positive_030.jpg,A+,not read,not read,A-,A+,A+,26.76,1.53,19.97
+A_Positive/A_Positive_031.jpg,A+,not read,AB+,A-,A+,A+,26.13,2.23,6.82
+A_Positive/A_Positive_032.jpg,A+,B-,AB-,A-,A+,A+,27.23,1.97,6.96
+A_Positive/A_Positive_033.jpg,A+,not read,not read,A-,A+,O+,0.0,1.98,5.78
+A_Positive/A_Positive_034.jpg,A+,not read,AB-,O-,A+,A+,35.3,1.81,36.75
+A_Positive/A_Positive_035.jpg,A+,not read,not read,O-,A+,A+,37.08,1.85,39.77
+A_Positive/A_Positive_036.jpg,A+,not read,not read,O-,A+,A+,33.12,1.5,28.74
+A_Positive/A_Positive_037.jpg,A+,not read,not read,A-,A+,O+,0.0,1.63,31.65
+A_Positive/A_Positive_038.jpg,A+,not read,not read,A-,A+,O+,0.0,1.73,33.55
+A_Positive/A_Positive_039.jpg,A+,not read,not read,A+,A+,A+,40.29,1.62,29.48
+A_Positive/A_Positive_040.jpg,A+,not read,not read,A-,A+,A+,16.07,1.68,23.54
+A_Positive/A_Positive_041.jpg,A+,not read,not read,A-,A+,A+,11.27,1.67,20.88
+A_Positive/A_Positive_042.jpg,A+,not read,not read,A-,A+,A+,36.77,1.75,25.79
+A_Positive/A_Positive_043.jpg,A+,not read,not read,A-,A+,A+,34.25,1.62,20.2
+A_Positive/A_Positive_044.jpg,A+,not read,not read,A-,A+,A+,26.18,1.8,28.31
+A_Positive/A_Positive_045.jpg,A+,not read,not read,A-,A+,A+,21.52,1.67,24.74
+A_Positive/A_Positive_046.jpg,A+,not read,not read,A-,AB+,A+,22.92,1.46,25.01
+A_Positive/A_Positive_047.jpg,A+,not read,not read,A-,AB+,A+,37.06,1.91,32.37
+A_Positive/A_Positive_048.jpg,A+,not read,not read,A-,AB+,A+,31.11,1.97,29.45
+A_Positive/A_Positive_049.jpg,A+,B-,AB-,A-,AB+,A+,30.98,1.83,26.94
+A_Positive/A_Positive_050.jpg,A+,not read,not read,A-,AB+,A+,35.0,1.87,36.23
+A_Positive/A_Positive_051.jpg,A+,not read,not read,A-,AB+,A+,37.98,1.74,35.14
+A_Positive/A_Positive_052.jpg,A+,not read,not read,A-,AB+,A+,37.1,1.71,32.32
+A_Positive/A_Positive_053.jpg,A+,not read,not read,A-,A+,A+,29.46,1.96,29.79
+A_Positive/A_Positive_054.jpg,A+,not read,not read,A-,A+,A+,29.93,1.84,27.43
+A_Positive/A_Positive_055.jpg,A+,not read,not read,A-,A+,A+,31.72,1.97,29.85
+A_Positive/A_Positive_056.jpg,A+,O-,A+,A-,A+,A+,28.55,2.04,41.24
+A_Positive/A_Positive_057.jpg,A+,not read,not read,A-,A+,A+,25.95,1.83,40.9
+A_Positive/A_Positive_058.jpg,A+,not read,not read,A-,A+,A+,28.01,1.86,41.75
+A_Positive/A_Positive_059.jpg,A+,A-,AB+,A-,A+,A+,29.96,2.06,43.66
+A_Positive/A_Positive_060.jpg,A+,not read,not read,A-,A+,A+,28.45,2.14,48.39
+A_Positive/A_Positive_061.jpg,A+,B-,A-,A-,A+,A+,29.47,1.94,38.87
+A_Positive/A_Positive_062.jpg,A+,not read,not read,A-,A+,A+,35.47,1.62,35.11
+A_Positive/A_Positive_063.jpg,A+,not read,not read,A-,A+,A+,37.41,1.71,34.09
+A_Positive/A_Positive_064.jpg,A+,not read,not read,A+,A+,A+,38.08,1.65,33.29
+A_Positive/A_Positive_065.jpg,A+,B+,AB+,A+,A+,A+,32.54,1.67,33.86
+A_Positive/A_Positive_066.jpg,A+,not read,not read,A+,A+,A+,32.02,1.58,33.68
+A_Positive/A_Positive_067.jpg,A+,B-,A+,A+,A+,A+,28.96,1.65,36.14
+A_Positive/A_Positive_068.jpg,A+,O-,AB-,A+,A+,A+,28.07,1.61,35.92
+A_Positive/A_Positive_069.jpg,A+,not read,A-,A-,A+,A+,34.52,1.61,42.85
+A_Positive/A_Positive_070.jpg,A+,not read,not read,A-,A+,A+,29.14,1.69,40.17
+A_Positive/A_Positive_071.jpg,A+,not read,not read,A-,A+,A+,37.35,1.73,38.98
+A_Positive/A_Positive_072.jpg,A+,not read,not read,A-,A+,A+,29.08,1.66,40.03
+A_Positive/A_Positive_073.jpg,A+,not read,not read,A-,AB+,A+,34.83,1.92,40.1
+A_Positive/A_Positive_074.jpg,A+,not read,not read,A-,AB+,A+,33.64,1.66,30.34
+A_Positive/A_Positive_075.jpg,A+,not read,not read,A-,A+,A+,29.55,1.59,35.74
+A_Positive/A_Positive_076.jpg,A+,not read,not read,A-,A+,A+,30.52,1.5,40.32
+A_Positive/A_Positive_077.jpg,A+,not read,O-,A-,A-,A+,6.92,1.57,16.61
+A_Positive/A_Positive_078.jpg,A+,not read,not read,A-,A-,A+,8.99,1.8,21.17
+A_Positive/A_Positive_079.jpg,A+,not read,not read,A-,O+,A+,7.51,1.52,23.16
+A_Positive/A_Positive_080.jpg,A+,not read,B+,O+,O+,O+,0.0,1.57,16.28
+A_Positive/A_Positive_081.jpg,A+,not read,not read,O-,O+,O+,0.0,1.41,14.14
+A_Positive/A_Positive_082.jpg,A+,not read,not read,A+,A+,A+,30.84,1.86,25.45
+A_Positive/A_Positive_083.jpg,A+,not read,not read,A+,A+,A+,32.19,1.82,25.72
+A_Positive/A_Positive_084.jpg,A+,not read,not read,A-,A+,O+,0.0,1.66,36.29
+A_Positive/A_Positive_085.jpg,A+,not read,AB-,A-,AB+,A+,9.49,1.85,34.33
+A_Positive/A_Positive_086.jpg,A+,not read,not read,A-,A+,A+,24.48,1.44,41.11
+A_Positive/A_Positive_087.jpg,A+,not read,not read,A-,A+,A+,23.72,1.37,39.35
+A_Positive/A_Positive_088.jpg,A+,not read,AB-,A-,AB+,A+,28.72,1.79,39.61
+A_Positive/A_Positive_089.jpg,A+,not read,not read,A-,A+,A+,27.72,1.54,36.87
+A_Positive/A_Positive_090.jpg,A+,not read,not read,A-,AB+,A+,29.5,1.51,37.21
+A_Positive/A_Positive_091.jpg,A+,not read,not read,A-,A+,A+,27.6,1.51,35.6
+A_Positive/A_Positive_092.jpg,A+,B-,AB-,A-,AB+,A+,24.08,1.45,35.09
+A_Positive/A_Positive_093.jpg,A+,O-,A-,A-,A+,A+,25.2,1.69,38.12
+A_Positive/A_Positive_094.jpg,A+,not read,not read,A-,A+,A+,25.12,1.57,40.49
+A_Positive/A_Positive_095.jpg,A+,not read,not read,A-,A+,A+,23.93,1.62,40.49
+A_Positive/A_Positive_096.jpg,A+,not read,not read,A-,AB+,A+,27.82,1.52,37.89
+A_Positive/A_Positive_097.jpg,A+,AB-,A-,A-,A+,A+,26.35,1.5,40.11
+A_Positive/A_Positive_098.jpg,A+,not read,not read,A-,A+,A+,37.7,1.64,30.62
+A_Positive/A_Positive_099.jpg,A+,not read,not read,A-,A+,A+,32.05,1.51,20.14
+A_Positive/A_Positive_100.jpg,A+,not read,not read,A-,AB+,A+,35.33,1.63,28.04
+A_Positive/A_Positive_101.jpg,A+,not read,not read,A-,AB+,A+,32.39,1.64,27.69
+A_Positive/A_Positive_102.jpg,A+,not read,not read,A-,AB+,A+,35.86,1.63,29.72
+A_Positive/A_Positive_103.jpg,A+,not read,not read,O-,A+,A+,30.82,1.67,33.39
+A_Positive/A_Positive_104.jpg,A+,not read,not read,A-,A+,A+,30.45,1.63,34.6
+A_Positive/A_Positive_105.jpg,A+,not read,not read,A-,A+,A+,29.86,1.61,32.82
+A_Positive/A_Positive_106.jpg,A+,not read,not read,O-,A+,A+,34.69,1.77,32.44
+A_Positive/A_Positive_107.jpg,A+,not read,not read,O-,A+,A+,31.7,1.67,29.1
+A_Positive/A_Positive_108.jpg,A+,not read,A+,A-,A+,A+,33.07,1.61,37.34
+A_Positive/A_Positive_109.jpg,A+,not read,AB-,A-,A+,A+,33.63,1.51,37.27
+A_Positive/A_Positive_110.jpg,A+,not read,not read,O-,A+,A+,27.35,1.82,19.82
+A_Positive/A_Positive_111.jpg,A+,not read,not read,A-,A+,A+,28.73,1.67,11.05
+A_Positive/A_Positive_112.jpg,A+,B-,not read,O-,A+,A+,28.39,1.69,39.33
+A_Positive/A_Positive_113.jpg,A+,not read,not read,O-,A+,A+,29.5,1.52,37.31
+A_Positive/A_Positive_114.jpg,A+,not read,not read,O-,A+,A+,26.06,1.65,39.98
+A_Positive/A_Positive_115.jpg,A+,not read,AB-,O-,A+,A+,27.76,1.38,38.74
+A_Positive/A_Positive_116.jpg,A+,not read,not read,O-,A+,A+,30.24,1.32,36.16
+A_Positive/A_Positive_117.jpg,A+,not read,not read,A-,A+,A+,31.49,1.44,36.45
+A_Positive/A_Positive_118.jpg,A+,not read,not read,A-,A+,A+,26.03,1.57,37.14
+A_Positive/A_Positive_119.jpg,A+,A-,A+,A-,A+,A+,30.88,1.89,35.68
+A_Positive/A_Positive_120.jpg,A+,not read,not read,A-,A+,A+,32.86,1.69,31.81
+A_Positive/A_Positive_121.jpg,A+,O-,AB+,O-,A+,A+,37.15,1.73,32.46
+A_Positive/A_Positive_122.jpg,A+,not read,not read,O-,A+,A+,33.07,1.68,28.43
+B_Negative/B_Negative_001.jpg,B-,O-,B+,O-,O-,B-,1.57,6.68,1.57
+B_Negative/B_Negative_002.jpg,B-,not read,not read,O-,B+,B-,1.94,5.86,1.73
+B_Negative/B_Negative_003.jpg,B-,O-,O-,O-,O-,B-,1.77,6.8,1.77
+B_Negative/B_Negative_004.jpg,B-,not read,not read,O-,B+,B-,1.77,5.71,1.66
+B_Positive/B_Positive_001.jpg,B+,O-,AB+,O-,B+,B+,2.43,24.9,20.35
+B_Positive/B_Positive_002.jpg,B+,not read,not read,O-,B+,B+,2.42,25.23,24.85
+B_Positive/B_Positive_003.jpg,B+,O-,B+,O-,B+,B+,1.98,25.49,34.98
+B_Positive/B_Positive_004.jpg,B+,O-,AB+,O-,B+,B+,2.39,26.79,34.04
+B_Positive/B_Positive_005.jpg,B+,not read,not read,O-,B+,B+,2.03,36.13,34.54
+B_Positive/B_Positive_006.jpg,B+,not read,not read,O-,B+,B+,1.4,30.43,39.23
+B_Positive/B_Positive_007.jpg,B+,not read,AB-,O-,B+,B+,2.1,28.25,28.46
+B_Positive/B_Positive_008.jpg,B+,not read,not read,O-,B+,B+,2.3,28.01,33.58
+B_Positive/B_Positive_009.jpg,B+,not read,AB-,O-,B+,B+,2.17,25.67,13.74
+B_Positive/B_Positive_010.jpg,B+,not read,not read,O-,AB-,B+,2.33,22.6,5.19
+B_Positive/B_Positive_011.jpg,B+,O-,B-,O-,B+,B+,1.86,26.49,37.33
+B_Positive/B_Positive_012.jpg,B+,not read,not read,O-,B+,B+,1.98,27.65,29.56
+B_Positive/B_Positive_013.jpg,B+,not read,AB+,O-,B+,B+,1.98,32.14,44.06
+B_Positive/B_Positive_014.jpg,B+,not read,not read,O-,B+,B+,2.02,30.94,40.9
+B_Positive/B_Positive_015.jpg,B+,O-,AB-,O-,B+,B+,2.24,35.38,34.72
+B_Positive/B_Positive_016.jpg,B+,not read,B+,O-,B+,B+,2.04,30.89,34.76
+B_Positive/B_Positive_017.jpg,B+,not read,not read,O-,O+,B+,1.9,28.16,33.7
+B_Positive/B_Positive_018.jpg,B+,not read,not read,O-,B+,B+,1.27,35.38,39.45
+B_Positive/B_Positive_019.jpg,B+,not read,not read,O-,B+,B+,2.12,30.74,34.71
+B_Positive/B_Positive_020.jpg,B+,not read,not read,O-,B+,B+,2.03,26.87,31.5
+B_Positive/B_Positive_021.jpg,B+,O-,AB+,O-,B+,B+,1.54,14.91,26.92
+B_Positive/B_Positive_022.jpg,B+,not read,not read,O-,B+,B+,1.31,14.24,27.42
+B_Positive/B_Positive_023.jpg,B+,not read,not read,O-,B+,B+,2.11,31.18,28.48
+B_Positive/B_Positive_024.jpg,B+,not read,not read,O-,B+,B+,2.09,29.19,35.69
+B_Positive/B_Positive_025.jpg,B+,O-,A+,O+,B+,B+,1.9,29.69,28.98
+B_Positive/B_Positive_026.jpg,B+,not read,not read,O+,B+,B+,2.0,26.37,34.17
+B_Positive/B_Positive_027.jpg,B+,not read,AB+,O-,B+,B+,2.01,39.76,37.57
+B_Positive/B_Positive_028.jpg,B+,not read,not read,O-,B+,B+,2.22,36.01,39.07
+B_Positive/B_Positive_029.jpg,B+,O-,A+,O-,B+,B+,1.98,39.78,40.71
+B_Positive/B_Positive_030.jpg,B+,not read,not read,O+,B+,B+,1.75,36.43,37.93
+B_Positive/B_Positive_031.jpg,B+,O-,A+,O-,B+,B+,1.86,26.71,28.98
+B_Positive/B_Positive_032.jpg,B+,O-,B-,O-,B+,B+,2.22,24.82,31.34
+B_Positive/B_Positive_033.jpg,B+,not read,not read,O-,B+,B+,1.7,26.69,27.66
+B_Positive/B_Positive_034.jpg,B+,not read,B-,O-,B+,B+,1.7,24.48,32.56
+B_Positive/B_Positive_035.jpg,B+,O-,A+,O-,B+,B+,2.14,28.65,39.67
+B_Positive/B_Positive_036.jpg,B+,not read,not read,O-,B+,B+,1.7,25.84,32.35
+B_Positive/B_Positive_037.jpg,B+,not read,not read,O-,B+,B+,1.91,27.79,32.13
+B_Positive/B_Positive_038.jpg,B+,not read,not read,O+,B+,B+,1.64,27.1,35.12
+B_Positive/B_Positive_039.jpg,B+,not read,not read,O-,B+,B+,2.09,31.34,30.1
+B_Positive/B_Positive_040.jpg,B+,not read,not read,O-,B+,B+,1.85,28.62,31.5
+B_Positive/B_Positive_041.jpg,B+,not read,not read,O+,B+,B+,1.79,31.89,32.43
+B_Positive/B_Positive_042.jpg,B+,not read,not read,O+,B+,B+,1.86,30.23,29.39
+B_Positive/B_Positive_043.jpg,B+,B-,A+,O-,B+,B+,2.23,18.46,30.82
+B_Positive/B_Positive_044.jpg,B+,not read,not read,O-,O+,B+,2.48,20.98,23.44
+B_Positive/B_Positive_045.jpg,B+,not read,not read,O-,B+,B+,1.74,18.03,30.58
+B_Positive/B_Positive_046.jpg,B+,not read,not read,O-,B+,B+,2.09,18.41,30.4
+B_Positive/B_Positive_047.jpg,B+,not read,not read,O-,B+,B+,2.66,33.81,33.06
+B_Positive/B_Positive_048.jpg,B+,not read,not read,O-,B+,B+,2.09,29.69,28.47
+B_Positive/B_Positive_049.jpg,B+,not read,not read,O-,B+,B+,1.81,33.62,31.28
+B_Positive/B_Positive_050.jpg,B+,not read,not read,O-,B+,B+,2.1,31.53,31.62
+B_Positive/B_Positive_051.jpg,B+,not read,not read,O-,B+,B+,2.28,10.11,32.52
+B_Positive/B_Positive_052.jpg,B+,not read,not read,O-,B+,B+,2.45,11.24,31.39
+B_Positive/B_Positive_053.jpg,B+,O-,O+,O-,B+,B+,1.98,26.56,39.88
+B_Positive/B_Positive_054.jpg,B+,not read,not read,O-,B+,B+,2.32,25.06,32.96
+B_Positive/B_Positive_055.jpg,B+,not read,not read,O-,B+,B+,2.3,33.54,37.81
+B_Positive/B_Positive_056.jpg,B+,not read,not read,O-,B+,B+,2.13,28.42,36.43
+B_Positive/B_Positive_057.jpg,B+,O-,O+,O-,B+,B+,1.89,32.07,39.34
+B_Positive/B_Positive_058.jpg,B+,not read,not read,O-,B+,B+,1.84,28.52,35.83
+B_Positive/B_Positive_059.jpg,B+,not read,not read,O-,B+,B+,1.82,27.71,26.49
+B_Positive/B_Positive_060.jpg,B+,not read,not read,O-,B+,B+,1.21,29.22,16.48
+B_Positive/B_Positive_061.jpg,B+,not read,not read,O-,B+,B+,2.09,30.03,31.63
+B_Positive/B_Positive_062.jpg,B+,not read,not read,O+,B+,B+,2.62,29.0,22.97
+B_Positive/B_Positive_063.jpg,B+,not read,not read,O-,B-,B+,1.66,29.09,24.42
+B_Positive/B_Positive_064.jpg,B+,not read,not read,O-,B-,B+,1.49,28.32,18.17
+B_Positive/B_Positive_065.jpg,B+,AB-,B-,B-,B-,B+,1.85,19.1,3.76
+B_Positive/B_Positive_066.jpg,B+,not read,not read,B-,B-,B+,1.51,17.39,7.82
+B_Positive/B_Positive_067.jpg,B+,not read,not read,O-,B+,B+,1.78,19.75,26.31
+B_Positive/B_Positive_068.jpg,B+,not read,not read,O-,B+,B+,1.89,18.34,16.33
+B_Positive/B_Positive_069.jpg,B+,not read,not read,O+,B+,B+,2.35,33.82,30.36
+B_Positive/B_Positive_070.jpg,B+,not read,not read,O+,B+,B+,2.4,31.95,30.9
+B_Positive/B_Positive_071.jpg,B+,not read,AB+,O-,B+,B+,2.53,34.77,38.18
+B_Positive/B_Positive_072.jpg,B+,not read,not read,O-,B+,B+,2.26,31.15,34.46
+B_Positive/B_Positive_073.jpg,B+,not read,not read,O+,B+,B+,2.41,25.92,38.85
+B_Positive/B_Positive_074.jpg,B+,not read,not read,O-,B+,B+,1.96,22.1,36.39
+B_Positive/B_Positive_075.jpg,B+,not read,not read,O-,B+,B+,2.07,26.28,28.29
+B_Positive/B_Positive_076.jpg,B+,not read,not read,O-,B+,B+,2.22,24.53,19.17
+B_Positive/B_Positive_077.jpg,B+,not read,not read,O-,B+,B+,2.27,37.19,40.44
+B_Positive/B_Positive_078.jpg,B+,not read,not read,O-,B+,B+,1.97,34.68,27.07
+B_Positive/B_Positive_079.jpg,B+,not read,not read,O-,B+,B+,2.16,33.78,23.34
+B_Positive/B_Positive_080.jpg,B+,not read,not read,O-,B+,B+,1.92,29.92,21.72
+B_Positive/B_Positive_081.jpg,B+,not read,not read,O-,B+,B+,1.81,31.23,20.09
+B_Positive/B_Positive_082.jpg,B+,not read,not read,O-,B+,B+,2.03,30.47,21.46
+B_Positive/B_Positive_083.jpg,B+,not read,not read,O-,B+,B+,2.11,34.73,21.42
+B_Positive/B_Positive_084.jpg,B+,not read,not read,O-,B+,B+,2.05,32.78,20.89
+B_Positive/B_Positive_085.jpg,B+,not read,not read,O-,B+,B+,2.06,30.81,33.04
+B_Positive/B_Positive_086.jpg,B+,not read,not read,O-,B+,B+,1.98,23.06,34.95
+B_Positive/B_Positive_087.jpg,B+,not read,not read,O-,B+,B+,2.16,27.44,31.97
+B_Positive/B_Positive_088.jpg,B+,not read,not read,O+,B+,B+,1.92,28.14,28.02
+B_Positive/B_Positive_089.jpg,B+,not read,not read,O-,B+,B+,2.55,25.47,33.51
+B_Positive/B_Positive_090.jpg,B+,not read,not read,O-,B+,B+,2.31,25.36,31.43
+B_Positive/B_Positive_091.jpg,B+,not read,not read,O+,B+,B+,2.44,24.25,34.91
+B_Positive/B_Positive_092.jpg,B+,not read,not read,O-,B+,B+,2.06,24.23,34.02
+B_Positive/B_Positive_093.jpg,B+,not read,not read,O-,B+,B+,1.94,25.2,34.29
+B_Positive/B_Positive_094.jpg,B+,O-,AB+,O-,B+,B+,2.0,35.27,38.77
+B_Positive/B_Positive_095.jpg,B+,not read,not read,O-,B+,B+,1.3,33.31,39.84
+B_Positive/B_Positive_096.jpg,B+,not read,not read,O-,B+,B+,1.63,34.25,39.52
+B_Positive/B_Positive_097.jpg,B+,not read,not read,O-,B+,B+,1.98,34.85,41.15
+B_Positive/B_Positive_098.jpg,B+,O-,A+,O-,B+,B+,2.28,15.6,37.79
+B_Positive/B_Positive_099.jpg,B+,not read,not read,O-,B+,B+,2.06,16.39,35.6
+B_Positive/B_Positive_100.jpg,B+,not read,A+,O-,B+,B+,1.94,32.81,34.66
+B_Positive/B_Positive_101.jpg,B+,not read,not read,O-,B+,B+,2.37,32.38,38.55
+B_Positive/B_Positive_102.jpg,B+,not read,not read,O-,B+,B+,2.0,33.9,39.53
+B_Positive/B_Positive_103.jpg,B+,not read,not read,O-,B+,B+,2.23,27.95,34.77
+B_Positive/B_Positive_104.jpg,B+,not read,AB+,O-,B+,B+,2.17,22.23,33.78
+B_Positive/B_Positive_105.jpg,B+,not read,not read,O-,B+,B+,2.11,19.96,26.76
+B_Positive/B_Positive_106.jpg,B+,not read,not read,O-,B+,B+,2.33,27.83,49.71
+B_Positive/B_Positive_107.jpg,B+,not read,not read,O-,B+,B+,2.0,24.6,44.01
+B_Positive/B_Positive_108.jpg,B+,not read,not read,O-,B+,B+,2.22,36.64,38.83
+B_Positive/B_Positive_109.jpg,B+,not read,not read,O-,B+,B+,2.2,33.93,23.9
+B_Positive/B_Positive_110.jpg,B+,not read,not read,O-,B+,B+,2.14,30.62,31.72
+B_Positive/B_Positive_111.jpg,B+,not read,not read,O-,B+,B+,2.16,26.13,30.1
+B_Positive/B_Positive_112.jpg,B+,not read,A-,O-,B+,B+,2.08,38.32,36.83
+B_Positive/B_Positive_113.jpg,B+,not read,not read,O-,B+,B+,1.36,37.67,39.22
+B_Positive/B_Positive_114.jpg,B+,not read,A-,O-,B+,B+,2.02,20.37,29.31
+B_Positive/B_Positive_115.jpg,B+,not read,not read,O-,B+,B+,2.29,18.66,28.73
+B_Positive/B_Positive_116.jpg,B+,B-,A+,O-,B+,B+,2.02,27.91,40.29
+B_Positive/B_Positive_117.jpg,B+,not read,not read,O-,B+,B+,2.04,27.7,40.37
+B_Positive/B_Positive_118.jpg,B+,not read,not read,O-,B+,B+,2.14,18.83,38.75
+B_Positive/B_Positive_119.jpg,B+,not read,not read,O-,B+,B+,2.07,18.3,38.6
+B_Positive/B_Positive_120.jpg,B+,not read,not read,O-,B+,B+,1.99,30.74,27.03
+B_Positive/B_Positive_121.jpg,B+,not read,not read,O-,B+,B+,1.97,29.89,27.39
+B_Positive/B_Positive_122.jpg,B+,not read,not read,O-,B+,B+,2.13,33.74,36.0
+B_Positive/B_Positive_123.jpg,B+,not read,A-,O-,B+,B+,1.81,33.97,29.09
+B_Positive/B_Positive_124.jpg,B+,not read,A+,O-,B+,B+,2.05,34.49,24.22
+B_Positive/B_Positive_125.jpg,B+,not read,not read,O-,B+,B+,2.15,32.62,26.2
+B_Positive/B_Positive_126.jpg,B+,not read,not read,O-,B+,B+,2.02,30.16,37.34
+B_Positive/B_Positive_127.jpg,B+,not read,not read,O-,B+,B+,1.87,29.53,34.11
+B_Positive/B_Positive_128.jpg,B+,not read,not read,O-,B+,B+,1.94,27.0,37.21
+B_Positive/B_Positive_129.jpg,B+,not read,not read,O-,B+,B+,2.02,28.24,39.33
+B_Positive/B_Positive_130.jpg,B+,not read,not read,O-,B+,B+,2.03,25.72,40.32
+B_Positive/B_Positive_131.jpg,B+,not read,not read,O-,B+,B+,2.33,32.64,36.0
+B_Positive/B_Positive_132.jpg,B+,not read,not read,O-,B+,B+,2.43,31.27,38.78
+B_Positive/B_Positive_133.jpg,B+,not read,not read,O-,B+,B+,1.8,20.52,34.21
+B_Positive/B_Positive_134.jpg,B+,not read,not read,O-,B+,B+,1.85,20.98,36.84
+B_Positive/B_Positive_135.jpg,B+,not read,AB-,O-,B+,B+,1.94,32.64,35.99
+B_Positive/B_Positive_136.jpg,B+,not read,not read,O-,B+,B+,1.9,33.04,36.02
+B_Positive/B_Positive_137.jpg,B+,not read,not read,O-,B+,B+,1.98,18.45,39.32
+B_Positive/B_Positive_138.jpg,B+,not read,not read,O-,B+,B+,2.04,19.47,40.27
+B_Positive/B_Positive_139.jpg,B+,not read,AB-,O-,B+,B+,2.08,35.28,42.2
+B_Positive/B_Positive_140.jpg,B+,not read,not read,O-,B+,B+,2.11,33.1,41.02
+B_Positive/B_Positive_141.jpg,B+,not read,not read,O-,B+,B+,2.52,31.43,46.8
+B_Positive/B_Positive_142.jpg,B+,not read,O+,O-,B+,B+,2.05,30.46,39.44
+B_Positive/B_Positive_143.jpg,B+,not read,not read,O-,B+,B+,2.51,28.87,46.12
+B_Positive/B_Positive_144.jpg,B+,not read,not read,O-,B+,B+,2.15,26.48,40.99
+B_Positive/B_Positive_145.jpg,B+,not read,not read,O-,B+,B+,2.11,34.91,39.88
+B_Positive/B_Positive_146.jpg,B+,not read,not read,O-,B+,B+,2.11,35.26,38.59
+B_Positive/B_Positive_147.jpg,B+,not read,not read,O-,AB+,B+,1.98,29.4,42.81
+B_Positive/B_Positive_148.jpg,B+,not read,not read,O-,B+,B+,2.09,27.75,39.94
+O_Negative/O_Negative_001.jpg,O-,not read,not read,O-,B-,O-,1.96,1.55,1.48
+O_Negative/O_Negative_002.jpg,O-,not read,not read,O-,O-,O-,2.14,1.67,1.49
+O_Negative/O_Negative_003.jpg,O-,not read,not read,O-,B-,O-,2.16,1.66,1.43
+O_Negative/O_Negative_004.jpg,O-,not read,not read,O-,O-,O-,1.86,1.46,1.74
+O_Negative/O_Negative_005.jpg,O-,not read,not read,O-,O+,O-,2.12,1.81,1.95
+O_Negative/O_Negative_006.jpg,O-,not read,not read,O-,O+,O-,1.86,1.81,1.79
+O_Negative/O_Negative_007.jpg,O-,not read,not read,O-,O-,O-,1.79,1.5,1.96
+O_Negative/O_Negative_008.jpg,O-,not read,not read,O-,A+,O-,2.1,1.61,2.01
+O_Negative/O_Negative_009.jpg,O-,not read,not read,O-,O-,O-,2.15,1.73,2.06
+O_Negative/O_Negative_010.jpg,O-,not read,not read,O-,O-,O-,1.9,1.7,2.09
+O_Negative/O_Negative_011.jpg,O-,not read,not read,O-,O-,O-,1.97,1.59,1.87
+O_Negative/O_Negative_012.jpg,O-,not read,not read,O-,B-,O-,1.92,1.83,1.74
+O_Negative/O_Negative_013.jpg,O-,not read,not read,O-,O-,O-,2.14,1.46,1.54
+O_Negative/O_Negative_014.jpg,O-,not read,not read,O-,O-,O-,2.13,1.8,1.71
+O_Negative/O_Negative_015.jpg,O-,not read,not read,O-,B-,O-,2.3,1.99,1.95
+O_Negative/O_Negative_016.jpg,O-,not read,not read,O-,B-,O-,2.05,1.78,1.91
+O_Negative/O_Negative_017.jpg,O-,not read,B-,O-,B-,O-,1.8,1.62,1.7
+O_Negative/O_Negative_018.jpg,O-,not read,not read,O-,B-,O-,1.83,1.62,1.63
+O_Negative/O_Negative_019.jpg,O-,B-,O+,O-,B-,O-,1.88,1.56,1.94
+O_Negative/O_Negative_020.jpg,O-,not read,not read,O-,O-,O-,2.1,1.53,2.04
+O_Negative/O_Negative_021.jpg,O-,not read,not read,O-,B-,O-,1.81,1.58,1.7
+O_Negative/O_Negative_022.jpg,O-,not read,B-,O-,O-,O-,1.99,1.56,1.42
+O_Negative/O_Negative_023.jpg,O-,not read,not read,O-,O-,O-,1.71,1.39,1.66
+O_Negative/O_Negative_024.jpg,O-,not read,not read,O-,O-,O-,2.07,1.5,1.41
+O_Negative/O_Negative_025.jpg,O-,not read,not read,O-,O-,O-,2.08,1.39,1.54
+O_Negative/O_Negative_026.jpg,O-,not read,not read,O-,O-,O-,2.18,1.48,1.56
+O_Negative/O_Negative_027.jpg,O-,not read,not read,O-,O-,not read,,,
+O_Negative/O_Negative_028.jpg,O-,not read,B+,O-,O-,not read,,,
+O_Positive/O_Positive_001.jpg,O+,O-,O+,O-,O+,O+,1.74,2.45,32.93
+O_Positive/O_Positive_002.jpg,O+,not read,not read,O-,O+,O+,2.49,1.72,33.38
+O_Positive/O_Positive_003.jpg,O+,O-,AB+,O-,O+,O+,1.8,2.1,24.52
+O_Positive/O_Positive_004.jpg,O+,not read,not read,O-,O+,O+,2.19,1.73,27.0
+O_Positive/O_Positive_005.jpg,O+,not read,A-,O-,O+,O+,1.93,1.63,32.23
+O_Positive/O_Positive_006.jpg,O+,not read,not read,O-,O+,O+,1.92,1.64,33.31
+O_Positive/O_Positive_007.jpg,O+,not read,not read,O-,O+,O+,2.54,1.57,35.92
+O_Positive/O_Positive_008.jpg,O+,not read,B-,O-,O+,O+,2.24,1.62,35.61
+O_Positive/O_Positive_009.jpg,O+,O-,A+,O-,O+,O+,2.24,1.72,28.82
+O_Positive/O_Positive_010.jpg,O+,O-,B+,O-,A+,O+,2.06,1.47,23.85
+O_Positive/O_Positive_011.jpg,O+,not read,B+,O-,O-,O+,2.25,1.56,30.24
+O_Positive/O_Positive_012.jpg,O+,not read,not read,O-,O-,O+,2.14,1.48,32.55
+O_Positive/O_Positive_013.jpg,O+,not read,A-,O-,O+,O+,2.09,1.84,44.08
+O_Positive/O_Positive_014.jpg,O+,O-,O+,O-,A+,O+,2.05,1.75,38.55
+O_Positive/O_Positive_015.jpg,O+,O-,AB+,O-,O+,O+,2.06,1.99,45.31
+O_Positive/O_Positive_016.jpg,O+,not read,not read,O-,O+,O+,1.75,1.69,43.68
+O_Positive/O_Positive_017.jpg,O+,not read,O+,O-,O+,O+,1.99,1.57,22.49
+O_Positive/O_Positive_018.jpg,O+,not read,not read,O-,O+,O+,2.01,1.56,17.34
+O_Positive/O_Positive_019.jpg,O+,O-,AB+,O-,O+,O+,2.03,1.69,31.89
+O_Positive/O_Positive_020.jpg,O+,not read,B+,O-,O+,O+,1.94,1.54,29.74
+O_Positive/O_Positive_021.jpg,O+,not read,not read,O+,O+,O+,1.63,2.19,30.93
+O_Positive/O_Positive_022.jpg,O+,not read,not read,O+,O+,O+,1.85,1.93,29.09
+O_Positive/O_Positive_023.jpg,O+,not read,A-,O-,O+,O+,1.83,1.73,35.28
+O_Positive/O_Positive_024.jpg,O+,not read,not read,O-,O+,O+,1.46,1.91,41.32
+O_Positive/O_Positive_025.jpg,O+,not read,A-,O-,O+,O+,1.97,2.28,42.18
+O_Positive/O_Positive_026.jpg,O+,not read,not read,O-,O+,O+,1.84,1.47,34.73
+O_Positive/O_Positive_027.jpg,O+,not read,not read,O+,O+,O+,1.84,1.7,36.1
+O_Positive/O_Positive_028.jpg,O+,not read,not read,O+,O+,O+,1.65,1.73,32.17
+O_Positive/O_Positive_029.jpg,O+,not read,not read,O-,O+,O+,1.68,1.65,42.48
+O_Positive/O_Positive_030.jpg,O+,not read,not read,O-,O+,O+,1.35,2.09,45.23
+O_Positive/O_Positive_031.jpg,O+,O-,A-,O-,B+,O+,2.01,1.85,47.42
+O_Positive/O_Positive_032.jpg,O+,not read,not read,O-,O+,O+,2.13,1.52,30.93
+O_Positive/O_Positive_033.jpg,O+,not read,B+,O-,B+,O+,1.89,2.07,43.01
+O_Positive/O_Positive_034.jpg,O+,not read,not read,O-,O+,O+,1.7,1.86,41.53
+O_Positive/O_Positive_035.jpg,O+,O-,AB+,O-,O+,O+,2.39,1.9,36.27
+O_Positive/O_Positive_036.jpg,O+,not read,not read,O-,B+,O+,2.13,1.65,35.85
+O_Positive/O_Positive_037.jpg,O+,O-,A+,O-,O+,O+,1.97,1.78,38.11
+O_Positive/O_Positive_038.jpg,O+,B-,not read,O-,O+,O+,2.0,1.78,35.35
+O_Positive/O_Positive_039.jpg,O+,not read,B+,O-,O+,O+,1.86,1.71,32.48
+O_Positive/O_Positive_040.jpg,O+,not read,not read,O-,O+,O+,1.76,1.71,35.87
+O_Positive/O_Positive_041.jpg,O+,not read,not read,O+,A+,O+,1.99,1.74,37.12
+O_Positive/O_Positive_042.jpg,O+,not read,not read,O+,O+,O+,1.98,1.57,34.73
+O_Positive/O_Positive_043.jpg,O+,O-,AB+,O-,O-,O+,1.78,1.91,29.4
+O_Positive/O_Positive_044.jpg,O+,not read,not read,O-,O-,O+,1.78,1.53,24.9
+O_Positive/O_Positive_045.jpg,O+,not read,B+,O-,O+,O+,1.62,1.64,29.86
+O_Positive/O_Positive_046.jpg,O+,not read,not read,O-,O+,O+,1.67,1.79,30.37
+O_Positive/O_Positive_047.jpg,O+,not read,not read,O-,O+,O+,1.98,2.01,34.13
+O_Positive/O_Positive_048.jpg,O+,not read,not read,O-,O+,O+,1.97,1.64,36.33
+O_Positive/O_Positive_049.jpg,O+,not read,not read,O+,O+,O+,1.59,1.73,25.34
+O_Positive/O_Positive_050.jpg,O+,not read,O-,O+,O+,O+,1.63,1.58,25.97
+O_Positive/O_Positive_051.jpg,O+,not read,AB-,O-,A+,O+,1.78,1.85,33.7
+O_Positive/O_Positive_052.jpg,O+,not read,not read,O-,O+,O+,1.54,1.45,37.04
+O_Positive/O_Positive_053.jpg,O+,not read,not read,O-,O+,O+,1.54,2.09,32.45
+O_Positive/O_Positive_054.jpg,O+,not read,not read,O-,O+,O+,1.4,1.62,28.98
+O_Positive/O_Positive_055.jpg,O+,O+,O+,O+,O+,O+,1.65,1.64,34.38
+O_Positive/O_Positive_056.jpg,O+,not read,not read,O+,O+,O+,1.6,1.61,28.33
+O_Positive/O_Positive_057.jpg,O+,not read,not read,O-,O+,O+,1.87,1.91,27.77
+O_Positive/O_Positive_058.jpg,O+,not read,not read,O-,O+,O+,1.83,1.49,28.55
+O_Positive/O_Positive_059.jpg,O+,not read,B+,O+,O+,O+,2.19,1.72,32.94
+O_Positive/O_Positive_060.jpg,O+,not read,not read,O+,A+,O+,1.86,1.54,37.14
+O_Positive/O_Positive_061.jpg,O+,not read,not read,O-,O-,O+,1.81,2.28,17.11
+O_Positive/O_Positive_062.jpg,O+,not read,not read,O-,O+,O+,1.78,1.99,24.24
+O_Positive/O_Positive_063.jpg,O+,not read,not read,O-,O+,O+,1.61,2.1,16.46
+O_Positive/O_Positive_064.jpg,O+,not read,not read,O-,O+,O+,1.83,2.12,14.37
+O_Positive/O_Positive_065.jpg,O+,not read,A+,O-,O+,O+,2.34,1.84,22.9
+O_Positive/O_Positive_066.jpg,O+,not read,not read,O-,B+,O+,2.19,1.66,20.77
+O_Positive/O_Positive_067.jpg,O+,not read,O+,O-,O+,O+,1.76,1.79,17.65
+O_Positive/O_Positive_068.jpg,O+,not read,not read,O-,O+,O+,1.75,1.58,19.49
+O_Positive/O_Positive_069.jpg,O+,not read,not read,O-,O+,O+,2.27,1.67,17.97
+O_Positive/O_Positive_070.jpg,O+,not read,not read,O-,O+,O+,2.39,1.6,14.4
+O_Positive/O_Positive_071.jpg,O+,not read,AB+,O+,B+,O+,1.91,1.75,26.79
+O_Positive/O_Positive_072.jpg,O+,not read,B+,O+,B+,O+,1.73,1.73,22.85
+O_Positive/O_Positive_073.jpg,O+,not read,not read,O+,O+,O+,1.9,1.79,37.63
+O_Positive/O_Positive_074.jpg,O+,not read,not read,O+,O+,O+,1.77,1.6,36.89
+O_Positive/O_Positive_075.jpg,O+,not read,not read,O+,O+,O+,1.64,1.62,34.96
+O_Positive/O_Positive_076.jpg,O+,not read,not read,O+,O+,O+,1.71,1.58,34.02
+O_Positive/O_Positive_077.jpg,O+,not read,AB-,O-,O+,O+,1.93,1.58,36.29
+O_Positive/O_Positive_078.jpg,O+,not read,not read,O-,O+,O+,2.08,1.47,39.28
+O_Positive/O_Positive_079.jpg,O+,not read,not read,O-,O+,O+,2.38,1.63,41.67
+O_Positive/O_Positive_080.jpg,O+,not read,not read,O-,O+,O+,2.39,1.56,40.87
+O_Positive/O_Positive_081.jpg,O+,not read,AB-,O-,O+,O+,2.03,1.62,40.22
+O_Positive/O_Positive_082.jpg,O+,not read,not read,O-,O+,O+,2.13,1.52,37.92
+O_Positive/O_Positive_083.jpg,O+,not read,not read,O-,O+,O+,1.91,1.78,37.74
+O_Positive/O_Positive_084.jpg,O+,not read,not read,O-,O+,O+,1.81,1.63,34.98
+O_Positive/O_Positive_085.jpg,O+,not read,not read,O-,O+,O+,1.91,1.63,26.4
+O_Positive/O_Positive_086.jpg,O+,not read,not read,O-,O+,O+,1.78,1.5,33.25
+O_Positive/O_Positive_087.jpg,O+,not read,not read,O-,O+,O+,1.62,1.57,35.06
+O_Positive/O_Positive_088.jpg,O+,not read,not read,O-,O+,O+,2.11,1.54,35.76
+O_Positive/O_Positive_089.jpg,O+,not read,AB-,O-,O-,O+,1.7,1.62,23.07
+O_Positive/O_Positive_090.jpg,O+,not read,not read,O-,O+,O+,1.58,1.49,22.19
+O_Positive/O_Positive_091.jpg,O+,not read,not read,O-,O-,O+,2.55,1.65,21.13
+O_Positive/O_Positive_092.jpg,O+,not read,not read,O-,A-,O+,2.36,1.5,27.42
+O_Positive/O_Positive_093.jpg,O+,not read,not read,O-,O+,O+,1.89,1.79,28.45
+O_Positive/O_Positive_094.jpg,O+,not read,not read,O-,B+,O+,1.7,1.71,22.7
+O_Positive/O_Positive_095.jpg,O+,not read,not read,O-,O+,O+,1.84,1.83,33.5
+O_Positive/O_Positive_096.jpg,O+,not read,not read,O-,O+,O+,1.51,1.57,27.97
+O_Positive/O_Positive_097.jpg,O+,O-,B+,O-,O+,O+,1.85,1.69,39.34
+O_Positive/O_Positive_098.jpg,O+,not read,not read,O-,O+,O+,1.92,1.38,34.95
+O_Positive/O_Positive_099.jpg,O+,not read,not read,O-,O+,O+,1.58,1.97,26.36
+O_Positive/O_Positive_100.jpg,O+,not read,not read,O-,O+,O+,1.51,2.0,20.31
+O_Positive/O_Positive_101.jpg,O+,O-,B+,O-,O+,O+,2.11,1.97,42.72
+O_Positive/O_Positive_102.jpg,O+,not read,not read,O-,O+,O+,1.9,1.65,40.38
+O_Positive/O_Positive_103.jpg,O+,not read,O-,O-,O+,O+,2.18,1.67,32.53
+O_Positive/O_Positive_104.jpg,O+,not read,not read,O-,O+,O+,2.13,1.44,31.15
+O_Positive/O_Positive_105.jpg,O+,not read,not read,O-,O+,O+,1.73,1.6,32.64
+O_Positive/O_Positive_106.jpg,O+,not read,not read,O+,O+,O+,1.72,1.48,26.6
+O_Positive/O_Positive_107.jpg,O+,not read,not read,O-,O+,O+,2.69,1.69,40.74
+O_Positive/O_Positive_108.jpg,O+,not read,not read,O-,O+,O+,2.55,1.68,39.13
+O_Positive/O_Positive_109.jpg,O+,not read,not read,O-,O+,O+,2.44,1.57,37.18
+O_Positive/O_Positive_110.jpg,O+,O-,AB+,O-,B+,O+,2.11,1.82,36.67
+O_Positive/O_Positive_111.jpg,O+,not read,not read,O-,B+,O+,2.51,1.63,35.76
+O_Positive/O_Positive_112.jpg,O+,not read,not read,O-,O+,O+,2.11,2.01,32.9
+O_Positive/O_Positive_113.jpg,O+,not read,not read,O-,O+,O+,2.11,1.97,30.56
+O_Positive/O_Positive_114.jpg,O+,not read,AB-,O-,A+,O+,2.11,1.52,41.3
+O_Positive/O_Positive_115.jpg,O+,not read,not read,O-,O+,O+,2.42,1.66,40.05
+O_Positive/O_Positive_116.jpg,O+,not read,not read,O-,O+,O+,2.07,1.52,33.43
+O_Positive/O_Positive_117.jpg,O+,not read,not read,O-,O+,O+,2.35,1.59,33.46
+O_Positive/O_Positive_118.jpg,O+,not read,not read,O-,O+,O+,2.44,1.72,42.52
+O_Positive/O_Positive_119.jpg,O+,not read,not read,O+,O+,O+,2.1,1.62,40.33
+O_Positive/O_Positive_120.jpg,O+,not read,not read,O-,O+,O+,2.15,2.07,35.26
+O_Positive/O_Positive_121.jpg,O+,not read,AB+,O-,O+,O+,2.15,1.61,35.5
+O_Positive/O_Positive_122.jpg,O+,not read,not read,O-,O+,O+,2.11,1.93,41.81
+O_Positive/O_Positive_123.jpg,O+,not read,not read,O-,O+,O+,2.36,1.65,39.17
+O_Positive/O_Positive_124.jpg,O+,O-,B+,O-,O+,O+,2.27,2.08,40.53
+O_Positive/O_Positive_125.jpg,O+,not read,not read,O-,O+,O+,2.15,1.66,39.91
+O_Positive/O_Positive_126.jpg,O+,not read,not read,O-,B+,O+,2.07,1.78,36.22
+O_Positive/O_Positive_127.jpg,O+,not read,not read,O-,O+,O+,2.2,1.8,34.8
+O_Positive/O_Positive_128.jpg,O+,not read,not read,O-,O+,O+,1.88,1.72,41.98
+O_Positive/O_Positive_129.jpg,O+,not read,not read,O-,O+,O+,2.25,1.56,40.36
+O_Positive/O_Positive_130.jpg,O+,not read,AB+,O-,O+,O+,1.88,1.97,40.99
+O_Positive/O_Positive_131.jpg,O+,not read,not read,O-,O+,O+,2.02,1.58,38.54
+O_Positive/O_Positive_132.jpg,O+,not read,AB+,O-,O+,O+,2.24,1.79,35.73
+O_Positive/O_Positive_133.jpg,O+,not read,A-,O-,O+,O+,2.54,1.87,38.76
+O_Positive/O_Positive_134.jpg,O+,not read,not read,O-,B+,O+,1.9,1.43,32.08
+O_Positive/O_Positive_135.jpg,O+,not read,not read,O-,O+,O+,1.9,1.33,32.54
+O_Positive/O_Positive_136.jpg,O+,O-,AB+,O-,O+,O+,1.98,1.76,32.4
+O_Positive/O_Positive_137.jpg,O+,not read,not read,O-,O+,O+,2.15,1.89,32.98
+O_Positive/O_Positive_138.jpg,O+,O+,O+,O-,O+,O+,1.92,1.57,33.84
+O_Positive/O_Positive_139.jpg,O+,O-,A+,O-,O+,O+,1.94,1.48,33.47
+O_Positive/O_Positive_140.jpg,O+,not read,not read,O-,A+,O+,1.73,1.49,40.56
+O_Positive/O_Positive_141.jpg,O+,not read,B-,O-,O+,O+,1.94,1.26,38.56
+O_Positive/O_Positive_142.jpg,O+,not read,not read,O-,O+,O+,2.03,1.49,26.87
+O_Positive/O_Positive_143.jpg,O+,not read,not read,O-,O+,O+,1.9,1.62,26.86
+O_Positive/O_Positive_144.jpg,O+,not read,AB-,O-,B+,O+,1.89,1.65,26.59
+O_Positive/O_Positive_145.jpg,O+,not read,not read,O-,O+,O+,2.08,1.49,31.25
+O_Positive/O_Positive_146.jpg,O+,not read,not read,O-,O+,O+,2.22,2.19,32.57
+O_Positive/O_Positive_147.jpg,O+,not read,not read,O-,O+,O+,1.97,1.85,32.14
+O_Positive/O_Positive_148.jpg,O+,not read,not read,O-,O+,O+,1.96,1.75,34.61
+O_Positive/O_Positive_149.jpg,O+,not read,A-,O-,O+,O+,1.76,1.73,32.28
+O_Positive/O_Positive_150.jpg,O+,not read,not read,O-,B+,O+,2.35,2.06,29.16
+O_Positive/O_Positive_151.jpg,O+,not read,not read,O-,O+,O+,2.27,1.93,22.65
+O_Positive/O_Positive_152.jpg,O+,not read,not read,O-,O+,O+,1.95,1.71,37.73
+O_Positive/O_Positive_153.jpg,O+,not read,not read,O-,O+,O+,2.02,1.66,35.91
+O_Positive/O_Positive_154.jpg,O+,not read,not read,O+,O+,A+,3.11,2.06,29.28
+O_Positive/O_Positive_155.jpg,O+,not read,not read,O+,O+,A+,3.94,1.96,28.58
+O_Positive/O_Positive_156.jpg,O+,not read,not read,O-,O+,O+,2.79,1.39,44.95
+O_Positive/O_Positive_157.jpg,O+,not read,not read,O+,O+,O+,1.88,1.49,43.95
+O_Positive/O_Positive_158.jpg,O+,not read,O+,O-,O+,O+,2.13,1.61,36.31
+O_Positive/O_Positive_159.jpg,O+,O-,not read,O-,O+,O+,2.11,1.76,31.82
+O_Positive/O_Positive_160.jpg,O+,not read,not read,O-,O+,O+,2.29,1.62,32.69
+O_Positive/O_Positive_161.jpg,O+,not read,not read,O-,O+,O+,2.22,1.72,34.49
+O_Positive/O_Positive_162.jpg,O+,not read,AB-,O-,O+,O+,2.31,1.39,37.81
+O_Positive/O_Positive_163.jpg,O+,not read,not read,O-,O+,O+,2.31,1.4,35.95

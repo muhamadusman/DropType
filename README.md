@@ -44,22 +44,32 @@ More examples are in [`results/figures`](results/figures).
 
 ## Results
 
-99 photos of 28 slides, none counted twice. Fitted thresholds were always tested on slides they had not seen. The range is the 95% confidence interval.
+**Outside test.** 565 photos from another laboratory, never used to design or tune anything. All settings come from the first dataset. The range is the 95% confidence interval.
+
+| Method | Blood group correct | Drops: sensitivity | Drops: specificity |
+| --- | :---: | :---: | :---: |
+| Paper's rule, published thresholds, drops cut out by hand | 89 / 565 = 0.16 (0.13–0.19) | 0.24 | 1.00 |
+| Paper's rule, refitted thresholds, drops cut out by hand | 471 / 565 = 0.83 (0.80–0.86) | 0.97 | 0.91 |
+| **DropType**, whole photo | **552 / 565 = 0.98** (0.96–0.99) | 0.99 | 0.99 |
+
+The photos show a dark floor around the tile, which the paper's threshold takes for blood. The paper's rule was therefore given the drops from the hand-drawn boxes of the dataset. Without that help it reads at most 24 photos correctly.
+
+**First dataset.** 99 photos of 28 slides, on which DropType was designed. Fitted thresholds were always tested on slides they had not seen.
 
 | Method | Photos correct | Slides correct | Drops: sensitivity | Drops: specificity |
 | --- | :---: | :---: | :---: | :---: |
 | Paper's rule, published thresholds | 17 / 99 | 5 / 28 (0.08–0.36) | 0.37 | 0.96 |
-| Paper's rule, thresholds refitted | 79 / 99 | 19 / 28 (0.49–0.82) | 0.88 | 0.91 |
+| Paper's rule, refitted thresholds | 79 / 99 | 19 / 28 (0.49–0.82) | 0.88 | 0.91 |
 | **DropType** | **98 / 99** | **28 / 28** (0.88–1.00) | 1.00 | 0.99 |
 
-The paper reported 79 of 80 private photos correct (0.99). With its published thresholds, the rule does not carry over to these photos. After refitting it works much better, but it still misses finely clumped drops and has trouble with uneven light.
+The paper reported 79 of 80 private photos correct (0.99).
 
 **Known limits.**
 
-- **Few slides.** ABO-BTI has 432 files, but only 104 different photos of 29 slides. A− is a single slide. Results per slide are the ones to trust.
-- **No outside test.** The grain measure was designed while looking at these photos. Only its threshold was tested on unseen slides, so expect lower numbers on new cameras and reagents.
-- **Order of the reagents.** The program must be told the order of the drops. If every photo is read from left to right, 92 photos are correct instead of 98, because some slides were photographed the other way round.
-- **Very sparse clumps.** If a drop has only a few separate clumps, the crop can cover just part of it.
+- **Dark clots in the blue Anti-A drop.** Red minus green misses part of them. This caused 9 of the 13 errors of the outside test, eight of them A+ read as O+.
+- **Very pale or gray drops** may not be found. This happened in 2 of the 565 photos.
+- **Few photos of the rare groups.** The outside test has only 4 B− photos, all of one slide. Other slides were also photographed more than once, so the true uncertainty is larger than the ranges suggest.
+- **Order of the reagents.** The program must be told the order of the drops from left to right.
 
 ## Repository structure
 
@@ -67,6 +77,7 @@ The paper reported 79 of 80 private photos correct (0.99). With its published th
 | --- | --- |
 | [`droptype.py`](droptype.py) | The image processing steps, the paper's rule and the grain measure |
 | [`run_all.py`](run_all.py) | Scores all methods, and writes the tables and figures |
+| [`test_mendeley.py`](test_mendeley.py) | Outside test with fixed settings |
 | [`type_slide.py`](type_slide.py) | Reads your own slide photos |
 | [`download_data.py`](download_data.py) | Downloads the public dataset |
 | [`labels.csv`](labels.csv) | The 104 different photos, with slide number, reagent order and label corrections |
@@ -87,11 +98,23 @@ pip install -r requirements.txt
 
 ### Reproduce the results
 
-The dataset is small (17 MB), and the whole run takes well under a minute on a laptop:
+The first dataset is small (17 MB), and the run takes well under a minute on a laptop:
 
 ```bash
 python download_data.py
 python run_all.py
+```
+
+For the outside test, download the [Mendeley dataset](https://data.mendeley.com/datasets/8m548j9m76/2) (283 MB) in a browser and unpack it, including the two zip files inside:
+
+```bash
+cd data
+unzip "Blood group slide image dataset.zip"
+cd "Blood group slide image dataset"
+unzip "Original Dataset.zip" -d "Original Dataset"
+unzip labels.zip -d labels
+cd ../..
+python test_mendeley.py "data/Blood group slide image dataset"
 ```
 
 Results are written to `results/` and replace the ones there.
@@ -111,11 +134,12 @@ python type_slide.py slide.jpg --order A B D
 
 ## Data
 
-The dataset is not included.
+The datasets are not included.
 
 | Dataset | Contents | License |
 | --- | --- | --- |
-| [ABO-BTI](https://doi.org/10.5281/zenodo.16971046) | Slide tests from two hospitals in Annaba, Algeria, with Anti-A, Anti-B, Anti-A,B and Anti-D | CC BY 4.0 |
+| [ABO-BTI](https://doi.org/10.5281/zenodo.16971046) | Slide tests from two hospitals in Annaba, Algeria, with Anti-A, Anti-B, Anti-A,B and Anti-D. 432 files, but only 104 different photos of 29 slides | CC BY 4.0 |
+| [Blood group slide image dataset](https://doi.org/10.17632/8m548j9m76.2) | Outside test: 565 different photos with Anti-A, Anti-B and Anti-D, and a box around each drop | CC BY 4.0 |
 
 ## Citation
 

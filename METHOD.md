@@ -77,12 +77,30 @@ gain comes from the grain.
 
 ## 5. Checks
 
-- **Design on the same photos.** Channel, grain measure and percentile were chosen after looking at all photos. Only the threshold was fitted without the test slide. There is no outside test yet.
+- **Design on the same photos.** Channel, grain measure and percentile were chosen after looking at all photos. Only the threshold was fitted without the test slide. Section 6 has an outside test.
 - **Margin.** Apart from the photo with the reflection, the largest grain of a smooth drop is 2.2 and the smallest of a clumped drop is 3.7.
 - **Slide 11.** The photos filed under O- are read as O-, and the later ones as O+.
 
-## 6. Another dataset
+## 6. Outside test
 
-[Blood group slide image dataset](https://doi.org/10.17632/8m548j9m76.2) (Mendeley Data, CC BY 4.0) has 565 photos with
-Anti-A, Anti-B and Anti-D drops, the same three as in the paper. It would make a good outside test. The site only allows
-downloads through a browser, so it was not used here.
+[Blood group slide image dataset](https://doi.org/10.17632/8m548j9m76.2) (Koppuravuri and Mudigonda, Mendeley Data,
+CC BY 4.0): 565 photos with Anti-A, Anti-B and Anti-D drops, the same three as in the paper. No two files are the same,
+but some slides were photographed several times, and the dataset does not say which.
+
+- **Nothing was changed** in `droptype.py` for this test. The grain threshold and the refitted thresholds of the paper's rule are those fitted on ABO-BTI.
+- **Order.** The class of each labeled box gives the reagent. It is Anti-A, Anti-B, Anti-D from left to right in all photos.
+- **Finding the drops.** 97% of the drops are found with an overlap (intersection over union) above 0.5 with the labeled box.
+- **Paper's rule.** The complement turns the dark floor around the tile into "blood". For a fair comparison, everything outside the labeled boxes was painted in the color of the tile. `results/mendeley_summary.json` has the results with and without this help.
+
+| Group | Photos | Read correctly | Errors |
+|---|:---:|:---:|---|
+| O- | 28 | 26 | 2 not read: the Anti-A drop is too gray |
+| O+ | 163 | 161 | 2 read as A+: compact spot in a smooth Anti-A drop |
+| A- | 25 | 25 | |
+| A+ | 122 | 114 | 8 read as O+: dark clots in the blue Anti-A drop partly missed |
+| B- | 4 | 4 | |
+| B+ | 148 | 148 | |
+| AB- | 22 | 22 | |
+| AB+ | 53 | 52 | 1 read as B+: same as for A+ |
+
+The errors were left as they are. Correcting them on these photos would turn the outside test into a tuning set.
