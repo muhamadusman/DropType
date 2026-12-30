@@ -1,0 +1,8 @@
+The photographs in results/figures and images come from ABO-BTI: ABO Blood Typing Image dataset
+and are used under the Creative Commons Attribution 4.0 International License (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+S. Daas, A. Chebli, T. Hafs. ABO-BTI: ABO Blood Typing Image dataset. Zenodo, 2025.
+https://doi.org/10.5281/zenodo.16971046
+
+Changes: resized, filtered, and overlaid with detected drops and readings.

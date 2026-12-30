@@ -1,0 +1,5 @@
+method,photos,not_read,photos_correct,photo_accuracy,slides,slides_correct,slide_accuracy,drop_sensitivity,drop_specificity,drop_accuracy,disagree_with_anti_ab,slide_ci_low,slide_ci_high
+paper,99,4,17,0.172,28,5,0.179,0.373,0.961,0.639,22,0.079,0.356
+"paper, refitted",99,6,79,0.798,28,19,0.679,0.88,0.905,0.891,6,0.493,0.821
+"red channel, refitted",99,3,34,0.343,28,8,0.286,0.645,0.832,0.73,33,0.153,0.471
+DropType,99,0,98,0.99,28,28,1.0,1.0,0.994,0.997,0,0.879,1.0
