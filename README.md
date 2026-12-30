@@ -21,6 +21,10 @@ In a slide test, one drop of blood is mixed with each reagent. The red cells clu
 3. **Judge each drop.** Measure the fine contrast inside the drop, called grain here. Clumped drops are grainy, smooth drops are not.
 4. **Look up the group.** Anti-A, Anti-B and Anti-D give the blood group. An Anti-A,B drop, if there is one, serves as a check.
 
+<p align="center">
+  <img src="images/droptype_architecture.png" width="900" alt="Pipeline in six panels: photo of four drops, thresholded red minus green, white pixels per column cut into four drops, fine contrast in each drop, grain of 36.0, 1.5, 40.7 and 7.9 against a threshold of 2.8, and the reading clumped, smooth, clumped, clumped, which gives A+.">
+</p>
+
 This follows our C-CODE 2017 paper, now on public data. Steps 1 and 3 were changed: the paper uses the HSV value channel, and judges a drop by its white area and number of objects. [`METHOD.md`](METHOD.md) lists what was kept, what was changed and why.
 
 > [!IMPORTANT]
@@ -82,6 +86,7 @@ The paper reported 79 of 80 private photos correct (0.99).
 | [`download_data.py`](download_data.py) | Downloads the public dataset |
 | [`labels.csv`](labels.csv) | The 104 different photos, with slide number, reagent order and label corrections |
 | [`METHOD.md`](METHOD.md) | Method, settings, checks and data problems |
+| [`images`](images) | Pipeline figure (PNG and PDF) and the script that draws it |
 | [`results`](results) | Sample figures and result tables |
 
 ## Getting started
