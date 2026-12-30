@@ -8,7 +8,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5.1-5c3ee8?logo=opencv&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
 
-[Overview](#overview) · [Samples](#samples) · [Results](#results) · [Repository structure](#repository-structure) · [Getting started](#getting-started) · [Data](#data) · [Citation](#citation)
+[Overview](#overview) · [Results](#results) · [Repository structure](#repository-structure) · [Getting started](#getting-started) · [Data](#data) · [Citation](#citation)
 
 </div>
 
@@ -29,22 +29,6 @@ This follows our C-CODE 2017 paper, now on public data. Steps 1 and 3 were chang
 
 > [!IMPORTANT]
 > This is research code. It is not a medical device and must not be used to choose blood for a transfusion.
-
-## Samples
-
-An A+ slide. The Anti-D drop on the right is only finely clumped, so it looks solid after thresholding, but its grain gives it away:
-
-<p align="center">
-  <img src="results/figures/A_post_15_1.png" width="620" alt="Photo of four blood drops above its thresholded version. Anti-A, Anti-A,B and Anti-D are read as clumped and Anti-B as smooth, which gives A+.">
-</p>
-
-The one misread photo: a reflection on the smooth Anti-B drop is taken for clumping.
-
-<p align="center">
-  <img src="results/figures/A_post_18_2.png" width="620" alt="Photo of four pale blood drops above its thresholded version. The Anti-B drop has two bright reflections and is wrongly read as clumped, which gives AB+ instead of A+.">
-</p>
-
-More examples are in [`results/figures`](results/figures).
 
 ## Results
 
@@ -87,7 +71,7 @@ The paper reported 79 of 80 private photos correct (0.99).
 | [`labels.csv`](labels.csv) | The 104 different photos, with slide number, reagent order and label corrections |
 | [`METHOD.md`](METHOD.md) | Method, settings, checks and data problems |
 | [`images`](images) | Pipeline figure (PNG and PDF) and the script that draws it |
-| [`results`](results) | Sample figures and result tables |
+| [`results`](results) | Result tables |
 
 ## Getting started
 
@@ -170,4 +154,4 @@ If you use this code in your research, please cite the paper and this repository
 
 ## License
 
-Released under the [MIT License](LICENSE). The sample photos come from ABO-BTI (CC BY 4.0); see [`results/LICENSE-ABO-BTI`](results/LICENSE-ABO-BTI).
+Released under the [MIT License](LICENSE). The photo in the pipeline figure comes from ABO-BTI (CC BY 4.0); see [`images/LICENSE-ABO-BTI`](images/LICENSE-ABO-BTI).
